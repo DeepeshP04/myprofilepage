@@ -42,7 +42,7 @@
     }
     .badge-stage { position: relative; width: min(100%, 470px); padding-top: 112px; perspective: 1100px; }
     .lanyard {
-      position: absolute; z-index: 0; top: 0; left: 50%; width: 76px; height: 145px;
+      position: absolute; z-index: 0; top: 0; left: 50%; width: 62px; height: 145px;
       transform: translateX(-50%); border: 1px solid rgba(255,255,255,.2); border-radius: 12px 12px 8px 8px;
       background: repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 1px, transparent 1px 4px), linear-gradient(90deg,#104d45 0%,#247a67 20%,#18594f 50%,#2c8872 78%,#104d45 100%);
       box-shadow: inset 5px 0 8px rgba(0,0,0,.17), inset -4px 0 8px rgba(255,255,255,.12), 0 7px 15px rgba(24,54,45,.2);
@@ -89,7 +89,7 @@
       border-radius: 14px;
       background: var(--card);
       background-clip: border-box;
-      box-shadow: 0 5px 18px rgba(29, 58, 48, .11), 0 1px 2px rgba(29, 58, 48, .08);
+      box-shadow: 0 16px 36px rgba(25, 43, 36, .20), 0 4px 10px rgba(25, 43, 36, .12), inset 0 1px 0 rgba(255,255,255,.72);
       text-align: center;
       transform-style:preserve-3d;
       animation: badge-sway 7s ease-in-out infinite;
@@ -256,6 +256,17 @@
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition-duration:.01ms !important; } }
       .cover { background: linear-gradient(125deg, #557c70 0%, #88a999 54%, #b5c1a7 100%); }
+    .profile-card { box-shadow: 0 24px 52px rgba(25,43,36,.27), 0 8px 18px rgba(25,43,36,.16), inset 0 1px 0 rgba(255,255,255,.78); }
+    .badge-stage:hover .profile-card { box-shadow: 0 30px 62px rgba(25,43,36,.32), 0 12px 24px rgba(25,43,36,.19), inset 0 1px 0 rgba(255,255,255,.78); }
+    .cover { height:118px; }
+    .avatar-wrap { margin-top:-50px !important; }
+    h1 { font-weight:600; letter-spacing:-.035em; }
+    .eyebrow { font-weight:600; letter-spacing:.12em; }
+    .role { font-weight:500; }
+    .availability, .social-link { font-weight:450; }
+    .skills li { font-weight:450; }
+    .contact-link { font-weight:500; }
+    @media (max-width:420px) { .cover { height:102px; } .avatar-wrap { margin-top:-46px !important; } }
   </style>
 </head>
 <body>
