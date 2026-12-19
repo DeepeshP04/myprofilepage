@@ -267,6 +267,16 @@
     .skills li { font-weight:450; }
     .contact-link { font-weight:500; }
     @media (max-width:420px) { .cover { height:102px; } .avatar-wrap { margin-top:-46px !important; } }
+    /* Responsive hanger runs from the viewport edge to the connector at the card top. */
+    body { display:block; min-height:100vh; padding:0 24px 24px; }
+    .badge-stage { --hanger-drop:clamp(104px, 17vh, 156px); width:min(100%,470px); margin:0 auto; padding-top:var(--hanger-drop); }
+    .lanyard { top:0; height:calc(var(--hanger-drop) - 38px); width:clamp(48px, 12vw, 62px); border-radius:0 0 9px 9px; }
+    .lanyard::before { top:clamp(16px, 4vh, 28px); }
+    .lanyard::after { left:7px; box-shadow:calc(clamp(48px, 12vw, 62px) - 16px) 0 rgba(0,0,0,.13); }
+    .badge-hardware { top:calc(var(--hanger-drop) - 30px); }
+    .badge-ring { top:0; }
+    .badge-clip { top:12px; }
+    @media (max-width:420px) { body { padding:0 14px 24px; } .badge-stage { --hanger-drop:clamp(96px, 15vh, 132px); } }
   </style>
 </head>
 <body>
