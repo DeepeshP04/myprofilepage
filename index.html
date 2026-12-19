@@ -8,7 +8,7 @@
   <style>
     :root {
       color-scheme: light;
-      --page: #edf2ef;
+      --page: #f0f2ef;
       --card: #fbfcfa;
       --text: #1c2b28;
       --muted: #687873;
@@ -19,7 +19,7 @@
     }
     :root[data-theme="dark"] {
       color-scheme: dark;
-      --page: #111a19;
+      --page: #141a18;
       --card: #1b2825;
       --text: #f0f5f2;
       --muted: #a8b8b1;
@@ -96,7 +96,7 @@
       transition: background .25s ease, border-color .25s ease, box-shadow .25s ease, transform .25s ease;
     }
     .badge-stage:hover .profile-card { transform:translateY(-5px) rotateX(1deg); box-shadow:0 16px 34px rgba(29,58,48,.18),0 2px 5px rgba(29,58,48,.1); }
-    .cover { height: 116px; margin: -30px -32px 0; background: radial-gradient(circle at 82% 18%, rgba(255,255,255,.3) 0 7%, transparent 7.5%), linear-gradient(125deg, #145c50, #79b697 58%, #d2c88a); }
+    .cover { height: 116px; margin: -30px -32px 0; background: linear-gradient(125deg, #557c70 0%, #88a999 54%, #b5c1a7 100%); }
     .identity { margin-top: -4px; }
     .role { display: inline-flex; margin-top: 12px; padding: 7px 12px; border: 1px solid var(--border); border-radius: 7px; background: var(--page); font-size: .88rem; font-weight: 600; }
     .meta { display:flex; align-items:center; justify-content:center; gap: 8px; min-height:20px; margin: 13px 0 0; color:var(--muted); font-size:.8rem; line-height:1.25; }
@@ -255,6 +255,7 @@
       .social-link { margin-top:13px; margin-bottom:3px; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition-duration:.01ms !important; } }
+      .cover { background: linear-gradient(125deg, #557c70 0%, #88a999 54%, #b5c1a7 100%); }
   </style>
 </head>
 <body>
@@ -380,6 +381,7 @@
   </script>
 </body>
 </html>
+
 
 
 
